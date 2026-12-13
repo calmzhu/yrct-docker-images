@@ -47,6 +47,7 @@
     - name: "1.35.7"
     - name: "1.36.0"
     - name: "1.37.1"
+    - name: "1.37.5"
 
 - source: certbot/certbot
   dst: yrct-mirror/certbot
@@ -619,7 +620,7 @@
 - source: ghcr.io/berriai/litellm
   dst: yrct-mirror/litellm
   tags:
-     - name: main-latest
+     - name: v1.113.4
 - source: nousresearch/hermes-agent
   dst: yrct-mirror/hermes-agent
   tags:
