@@ -684,3 +684,11 @@
   tags:
     - name: 3.13.6-management-alpine
     - name: management-alpine
+- source: hashicorp/vault-secrets-operator
+  dst: yrct-mirror/vault-secrets-operator
+  tags:
+    - name: "1.4.0"
+- source: quay.io/brancz/kube-rbac-proxy
+  dst: yrct-mirror/kube-rbac-proxy
+  tags:
+    - name: "v0.18.1"
